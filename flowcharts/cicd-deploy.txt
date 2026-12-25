@@ -1,0 +1,15 @@
+# CI/CD Staging & Production Deploy
+# Open interactively: https://aidrawtool.com/flowchart-generator?preset=cicd-deploy
+
+(Start) -> [io] Push commit to main
+[io] Push commit to main -> [Run unit & lint checks]
+[Run unit & lint checks] -> {Tests pass?}
+{Tests pass?} -> |No| [Notify author]
+[Notify author] -> (End)
+{Tests pass?} -> |Yes| [Build production bundle]
+[Build production bundle] -> [Deploy to staging]
+[Deploy to staging] -> {Smoke test OK?}
+{Smoke test OK?} -> |Yes| [Promote to production]
+{Smoke test OK?} -> |No| [Rollback release]
+[Promote to production] -> (End)
+[Rollback release] -> (End)

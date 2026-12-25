@@ -1,0 +1,10 @@
+# Book Loan Workflow
+# Open interactively: https://aidrawtool.com/flowchart-generator?preset=book-loan
+
+(Start) -> [io] Select book copy
+[io] Select book copy -> {Copy available?}
+{Copy available?} -> |Yes| [Create loan]
+{Copy available?} -> |No| [Offer reservation]
+[Create loan] -> [Mark copy on loan]
+[Mark copy on loan] -> (End)
+[Offer reservation] -> (End)

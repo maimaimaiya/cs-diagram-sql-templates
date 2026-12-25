@@ -1,0 +1,12 @@
+# Login & 2FA Verification
+# Open interactively: https://aidrawtool.com/flowchart-generator?preset=login-2fa
+
+(Start) -> [io] Enter email & password
+[io] Enter email & password -> {Credentials valid?}
+{Credentials valid?} -> |No| [Increment failed counter]
+[Increment failed counter] -> (End)
+{Credentials valid?} -> |Yes| {2FA enabled?}
+{2FA enabled?} -> |No| [Issue session token]
+{2FA enabled?} -> |Yes| [io] Verify OTP code
+[io] Verify OTP code -> [Issue session token]
+[Issue session token] -> (End)

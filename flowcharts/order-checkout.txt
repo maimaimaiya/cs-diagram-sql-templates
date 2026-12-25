@@ -1,0 +1,14 @@
+# Order Checkout Workflow
+# Open interactively: https://aidrawtool.com/flowchart-generator?preset=order-checkout
+
+(Start) -> [io] Review shopping cart
+[io] Review shopping cart -> {Items in stock?}
+{Items in stock?} -> |No| [Notify out of stock]
+[Notify out of stock] -> (End)
+{Items in stock?} -> |Yes| [Calculate total & tax]
+[Calculate total & tax] -> [io] Process payment
+[io] Process payment -> {Payment approved?}
+{Payment approved?} -> |Yes| [Create order & dispatch]
+{Payment approved?} -> |No| [io] Show retry prompt
+[io] Show retry prompt -> [io] Process payment
+[Create order & dispatch] -> (End)

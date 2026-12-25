@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS Diagram &amp; SQL Templates — Open-Source ER &amp; Flowchart Collection</title>
+  <meta name="description" content="Free normalized MySQL DDL schemas and ISO 5807 flowchart arrow-syntax templates for CS students, DBMS labs, and software engineers.">
+  <style>
+    :root { --bg: #f7f8fa; --card: #ffffff; --ink: #172033; --body: #334155; --muted: #526173; --line: #e2e8f0; --accent: #0075de; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--body); line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { color: var(--ink); font-size: 32px; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { color: var(--ink); font-size: 20px; margin: 36px 0 12px; }
+    p { margin: 0 0 16px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+    th { background: #f8fafc; color: var(--ink); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    .cta { display: inline-block; margin-top: 8px; padding: 10px 18px; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; }
+    .cta:hover { text-decoration: none; opacity: 0.92; }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>CS Diagram &amp; SQL Templates</h1>
+    <p>Open-source collection of normalized MySQL <code>CREATE TABLE</code> schemas and ISO 5807 flowchart arrow-syntax files for computer science coursework, DBMS labs, and technical documentation.</p>
+    <a class="cta" href="https://aidrawtool.com/er-diagram-generator">Open Free ER Diagram Generator →</a>
+
+    <h2>Relational Database Schemas (MySQL DDL)</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>System</th><th>Size</th><th>SQL Source</th><th>Interactive Studio</th></tr></thead>
+        <tbody>
+          <tr><td>Library Management System</td><td>5 tables · 4 FKs</td><td><a href="sql/library.sql">library.sql</a></td><td><a href="https://aidrawtool.com/library-management-system-er-diagram">Full ER Guide</a></td></tr>
+          <tr><td>Hospital Appointment System</td><td>5 tables · 4 FKs</td><td><a href="sql/hospital.sql">hospital.sql</a></td><td><a href="https://aidrawtool.com/hospital-management-system-er-diagram">Full ER Guide</a></td></tr>
+          <tr><td>Student Course Registration</td><td>5 tables · 4 FKs</td><td><a href="sql/student.sql">student.sql</a></td><td><a href="https://aidrawtool.com/student-management-system-er-diagram">Full ER Guide</a></td></tr>
+          <tr><td>Online Shopping System</td><td>5 tables · 4 FKs</td><td><a href="sql/ecommerce.sql">ecommerce.sql</a></td><td><a href="https://aidrawtool.com/ecommerce-database-er-diagram">Full ER Guide</a></td></tr>
+          <tr><td>Banking Core Ledger</td><td>4 tables · 3 FKs</td><td><a href="sql/banking.sql">banking.sql</a></td><td><a href="https://aidrawtool.com/guides/how-to-draw-er-diagram-from-sql">SQL to ER Guide</a></td></tr>
+          <tr><td>Hotel Room Booking</td><td>4 tables · 3 FKs</td><td><a href="sql/hotel-booking.sql">hotel-booking.sql</a></td><td><a href="https://aidrawtool.com/hotel-management-system-er-diagram">Full ER Guide</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>ISO 5807 Flowchart Templates</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Workflow</th><th>Syntax Source</th><th>Interactive Studio</th></tr></thead>
+        <tbody>
+          <tr><td>Book Loan Workflow</td><td><a href="flowcharts/book-loan.txt">book-loan.txt</a></td><td><a href="https://aidrawtool.com/flowchart-generator?preset=book-loan">Edit Flowchart</a></td></tr>
+          <tr><td>Login &amp; 2FA Verification</td><td><a href="flowcharts/login-2fa.txt">login-2fa.txt</a></td><td><a href="https://aidrawtool.com/flowchart-generator?preset=login-2fa">Edit Flowchart</a></td></tr>
+          <tr><td>Order Checkout &amp; Retry Loop</td><td><a href="flowcharts/order-checkout.txt">order-checkout.txt</a></td><td><a href="https://aidrawtool.com/flowchart-generator?preset=order-checkout">Edit Flowchart</a></td></tr>
+          <tr><td>CI/CD Staging &amp; Production Deploy</td><td><a href="flowcharts/cicd-deploy.txt">cicd-deploy.txt</a></td><td><a href="https://aidrawtool.com/flowchart-generator?preset=cicd-deploy">Edit Flowchart</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      MIT Licensed · Interactive rendering powered by <a href="https://aidrawtool.com/">AIDrawTool</a> · Turn SQL into <a href="https://aidrawtool.com/three-line-table">academic three-line tables</a> and <a href="https://aidrawtool.com/thesis-formatter">formatted thesis chapters</a>.
+    </footer>
+  </main>
+</body>
+</html>
